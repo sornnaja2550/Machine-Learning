@@ -1,0 +1,6 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Train time (s)
+Random Forest,0.9757,0.8922,0.8919,0.892,35.1
+Gradient Boosting,0.972,0.8522,0.9131,0.8802,61.7
+MLP (Neural Net),0.9515,0.7502,0.9113,0.8121,64.5
+KNN,0.9082,0.6597,0.9023,0.7293,0.0
+Logistic Regression,0.6618,0.4421,0.7735,0.4755,33.7
